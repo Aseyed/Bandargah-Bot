@@ -1,0 +1,31 @@
+# Telegram Bot Configuration
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Database Configuration (optional - defaults to SQLite)
+DATABASE_URL=sqlite:///./download_bot.db
+# For PostgreSQL: DATABASE_URL=postgresql://user:password@localhost/dbname
+
+# Download Configuration
+DOWNLOAD_PATH=./downloads
+MAX_FILE_SIZE=104857600
+
+# Spotify API (optional)
+SPOTIFY_CLIENT_ID=your_spotify_client_id
+SPOTIFY_CLIENT_SECRET=your_spotify_client_secret
+
+# Rate Limiting
+MAX_DOWNLOADS_PER_USER=10
+RATE_LIMIT_WINDOW=3600
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=bot.log
+
+# Payment System
+TRIAL_DOWNLOADS=3
+PAID_DOWNLOADS=20
+PAYMENT_AMOUNT=500
+CARD_NUMBER=1234-5678-9012-3456
+
+# Admin Settings
+ADMIN_TELEGRAM_ID=your_admin_telegram_id
